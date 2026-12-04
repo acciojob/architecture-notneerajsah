@@ -1,1 +1,23 @@
-/*  your css code here. If applicable */
+*{
+	background-color:#CBD6CB;
+}
+table{
+	width:1100px;
+	border:1px solid black;
+}
+.imageContainer{
+	width:1100px;
+}
+.imageContainer img{
+	width:24%
+}
+.img_container{
+	width:200px;
+	align-items:center;
+	
+}
+.img_container img{
+	width:90%;
+	
+}
+
